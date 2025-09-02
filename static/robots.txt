@@ -121,3 +121,57 @@ Disallow: /
 
 User-agent: YouBot
 Disallow: /
+
+# Microsoft/Bing AI crawlers
+User-agent: BingBot
+Disallow: /
+
+User-agent: msnbot
+Disallow: /
+
+# Meta AI crawlers (additional to FacebookBot)
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Meta-ExternalFetcher
+Disallow: /
+
+# Additional Google AI crawlers
+User-agent: GoogleOther
+Disallow: /
+
+User-agent: GoogleOther-Image
+Disallow: /
+
+User-agent: GoogleOther-Video
+Disallow: /
+
+# Academic/Research crawlers
+User-agent: ImagesiftBot
+Disallow: /
+
+User-agent: ChatGPT-Crawler
+Disallow: /
+
+# Other commercial AI services
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# AI training specific
+User-agent: ChatGPT
+Disallow: /
+
+User-agent: GPT-4
+Disallow: /
+
+User-agent: Claude
+Disallow: /
