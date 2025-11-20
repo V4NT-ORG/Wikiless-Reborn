@@ -10,7 +10,7 @@
     "express": "^5.1.0",
     "got": "^14.4.9",
     "node-html-parser": "^7.0.1",
-    "redis": "^5.8.2",
+    "redis": "^5.10.0",
     "express-rate-limit": "^8.1.0",
     "lusca": "^1.7.0",
     "connect-redis": "^9.0.0",
